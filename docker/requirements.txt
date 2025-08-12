@@ -1,0 +1,6 @@
+pandas
+awswrangler
+boto3
+botocore
+Faker
+apache-airflow[amazon]
